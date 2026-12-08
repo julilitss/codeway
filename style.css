@@ -137,6 +137,11 @@ body {
     cursor: pointer;
     transition: opacity 150ms ease, transform 150ms ease;
 }
+.contact__submit:hover {
+    background-color: #c8e653;
+    transform: scale(1.04);
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.15);
+}
 
 .contact__submit:focus-visible {
     outline: 3px solid #a6c837;
